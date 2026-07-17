@@ -30,7 +30,7 @@ de la app** — los parches aparecen en cuanto guardas el archivo.
       "engine": "rpgmmz",
       "author": "NEKOBOT",
       "size": "2.3 MB",
-      "url": "https://github.com/NEKOBOT003/nekohub/releases/download/v1/tcoaal_es.neko",
+      "url": "https://github.com/NEKOBOTMX/nekohub/releases/download/v1/tcoaal_es.neko",
       "description": "Traducción completa al español neutro."
     }
   ]
