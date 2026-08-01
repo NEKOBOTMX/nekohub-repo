@@ -1,17 +1,16 @@
 {
   "version": 1,
-  "updated": "2026-07-17",
+  "updated": "2026-07-31",
   "patches": [
     {
-      "name": "EJEMPLO — Traducción ES (borra esta entrada)",
-      "target": "Nombre EXACTO del juego en la biblioteca",
+      "name": "Winter Memories — Touch & Mouse Fix",
+      "target": "Winter Memories",
       "targetHash": null,
-      "type": "translation",
-      "engine": "rpgmmz",
-      "author": "NEKOBOT",
-      "size": "2.3 MB",
-      "url": "https://github.com/NEKOBOTMX/nekohub/releases/download/v1/mi_traduccion.neko",
-      "description": "Traducción completa al español neutro. Reemplaza este ejemplo por tus parches reales."
+      "type": "plugin",
+      "engine": "rpgmmv",
+      "size": "2.1 KB",
+      "url": "https://github.com/NEKOBOTMX/nekohub-repo/releases/download/v1/winter_memories_touch_fix.neko",
+      "description": "Inyecta plugins de kin-kun para habilitar controles táctiles y clic central."
     }
   ]
 }
